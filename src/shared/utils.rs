@@ -3,13 +3,13 @@
 macro_rules! test_part_1 {
     ($value:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file;
+        use advent_of_code_2026::shared::solution::read_file_inputs;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
         if std::env::var("CI").is_err() {
-            assert_eq!($value, (Solution {}).part_1(&read_file("inputs", &DAY)));
+            assert_eq!($value, (Solution {}).part_1(&read_file_inputs(&DAY)));
         }
     }};
 }
@@ -19,13 +19,13 @@ macro_rules! test_part_1 {
 macro_rules! test_part_2 {
     ($value:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file;
+        use advent_of_code_2026::shared::solution::read_file_inputs;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
         if std::env::var("CI").is_err() {
-            assert_eq!($value, (Solution {}).part_2(&read_file("inputs", &DAY)));
+            assert_eq!($value, (Solution {}).part_2(&read_file_inputs(&DAY)));
         }
     }};
 }
@@ -35,24 +35,24 @@ macro_rules! test_part_2 {
 macro_rules! test_example_part_1 {
     ($value:literal, $part:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file_part;
+        use advent_of_code_2026::shared::solution::read_file_examples_part;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
         assert_eq!(
             $value,
-            (Solution {}).part_1(&read_file_part("examples", &DAY, $part))
+            (Solution {}).part_1(&read_file_examples_part(&DAY, $part))
         );
     }};
     ($value:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file;
+        use advent_of_code_2026::shared::solution::read_file_examples;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
-        assert_eq!($value, (Solution {}).part_1(&read_file("examples", &DAY)));
+        assert_eq!($value, (Solution {}).part_1(&read_file_examples(&DAY)));
     }};
 }
 
@@ -61,23 +61,23 @@ macro_rules! test_example_part_1 {
 macro_rules! test_example_part_2 {
     ($value:literal, $part:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file_part;
+        use advent_of_code_2026::shared::solution::read_file_examples_part;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
         assert_eq!(
             $value,
-            (Solution {}).part_2(&read_file_part("examples", &DAY, $part))
+            (Solution {}).part_2(&read_file_examples_part(&DAY, $part))
         );
     }};
     ($value:literal) => {{
         use advent_of_code_2026::shared::Parts;
-        use advent_of_code_2026::shared::solution::read_file;
+        use advent_of_code_2026::shared::solution::read_file_examples;
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, Solution};
 
-        assert_eq!($value, (Solution {}).part_2(&read_file("examples", &DAY)));
+        assert_eq!($value, (Solution {}).part_2(&read_file_examples(&DAY)));
     }};
 }
