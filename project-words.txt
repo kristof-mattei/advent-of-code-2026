@@ -44,7 +44,6 @@ slurpfile
 startswith
 striptags
 supertrait
-swellaby
 taiki
 targetplatformdash
 telem
@@ -59,3 +58,4 @@ unseparated
 usernamehw
 vadimcn
 zizmor
+zizmor's
