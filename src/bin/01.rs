@@ -1,9 +1,9 @@
 use std::cmp::Reverse;
 
-use advent_of_code_2026::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2026::solution!(16_309_368_u32, 60_294_190_u32);
+advent_of_code::solution!(16_309_368_u32, 60_294_190_u32);
 
 fn parse_input(input: &str) -> HashMap<u32, usize /* count */> {
     let mut map = HashMap::new();
@@ -44,7 +44,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod test {
     mod part_1 {
-        use advent_of_code_2026::{test_example_part_1, test_part_1};
+        use advent_of_code::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -58,7 +58,7 @@ mod test {
     }
 
     mod part_2 {
-        use advent_of_code_2026::{test_example_part_2, test_part_2};
+        use advent_of_code::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
