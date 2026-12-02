@@ -12,6 +12,7 @@ dorny
 endfor
 endmacro
 errorlens
+fieldless
 grcov
 headgreen
 idents
