@@ -1,6 +1,6 @@
 use advent_of_code::{PartSolution, Parts};
 
-advent_of_code::solution!();
+advent_of_code::solution!(3270, 5431);
 
 const COLOR_COUNT: usize = 6;
 
