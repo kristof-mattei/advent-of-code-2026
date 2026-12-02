@@ -1,6 +1,6 @@
-use advent_of_code_2026::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2026::solution!();
+advent_of_code::solution!();
 
 const COLOR_COUNT: usize = 6;
 
@@ -101,7 +101,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod test {
     mod part_1 {
-        use advent_of_code_2026::{test_example_part_1, test_part_1};
+        use advent_of_code::{test_example_part_1, test_part_1};
 
         use crate::{Color, distance};
 
@@ -138,7 +138,7 @@ mod test {
     }
 
     mod part_2 {
-        use advent_of_code_2026::{test_example_part_2, test_part_2};
+        use advent_of_code::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
